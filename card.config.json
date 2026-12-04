@@ -1,0 +1,19 @@
+{
+  "$schema": "https://termcard.dev/schema.json",
+  "name": "Your Name",
+  "title": "What you do",
+  "tagline": "@your-handle",
+  "description": "One or two sentences about you and your work.",
+  "email": "you@example.com",
+  "website": "https://example.com",
+  "location": "City · Country",
+  "links": [
+    "https://github.com/your-username",
+    "https://www.linkedin.com/in/your-username"
+  ],
+  "language": {
+    "default": "auto",
+    "available": ["en"]
+  },
+  "credit": true
+}

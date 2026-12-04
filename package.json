@@ -1,0 +1,29 @@
+{
+  "name": "my-termcard",
+  "version": "1.0.0",
+  "description": "A terminal business card. Run it with npx.",
+  "type": "module",
+  "bin": {
+    "my-termcard": "bin/card.js"
+  },
+  "files": [
+    "bin",
+    "card.config.json"
+  ],
+  "scripts": {
+    "start": "node bin/card.js",
+    "validate": "termcard validate"
+  },
+  "dependencies": {
+    "termcard": "^1.10.2"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "keywords": [
+    "business-card",
+    "termcard",
+    "npx"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}

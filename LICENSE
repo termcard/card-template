@@ -1,0 +1,11 @@
+Copyright (c) the person or organization named in card.config.json. All rights reserved.
+
+This package contains a business card. You may install and run it (for example with "npx")
+to view the card and use its contact features.
+
+You may not copy, modify, republish or redistribute this package or its content, in whole
+or in part, without the prior written permission of the copyright holder.
+
+The card is rendered by Termcard (https://www.npmjs.com/package/termcard), which is licensed
+separately under the MIT License. The template this repository was made from
+(https://github.com/termcard/card-template) is also MIT licensed.
