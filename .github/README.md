@@ -16,7 +16,7 @@ No installs. Edit one file, run one workflow, and anyone can meet you with `npx 
 
 [![Check](https://github.com/termcard/card-template/actions/workflows/check.yml/badge.svg)](https://github.com/termcard/card-template/actions/workflows/check.yml)
 [![termcard on npm](https://img.shields.io/npm/v/termcard?color=87afd7&label=termcard)](https://www.npmjs.com/package/termcard)
-[![Languages](https://img.shields.io/badge/languages-31-D7AF5F)](https://termcard.dev/docs/configuration#languages)
+[![Languages](https://img.shields.io/badge/languages-32-D7AF5F)](https://termcard.dev/docs/configuration#languages)
 [![Cost](https://img.shields.io/badge/cost-free-brightgreen)](#good-to-know)
 [![Template license: MIT](https://img.shields.io/badge/template-MIT-blue)](https://github.com/aepasahan/termcard/blob/main/LICENSE)
 
